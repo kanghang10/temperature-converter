@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #292B28;
+    color: #35483C;
+    height: 100vh;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-container {
+    border-radius: 8px;
+    width: 400px;
+    padding: 24px;
+    background-color: #F3EEE5;
+}
+
+header {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #35483C;
+}
+
+label {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+input {
+    box-sizing: border-box;
+    background: none;
+    border: 1px solid #292B28;
+    border-radius: 4px;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    margin-top: 4px;
+}
+
+input:focus {
+    outline: none;
+}
